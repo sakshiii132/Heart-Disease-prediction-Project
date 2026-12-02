@@ -1,4 +1,27 @@
-#  Heart Disease Prediction – End-to-End Machine Learning Web Application
+# ❤️ Heart Disease Prediction
+### End-to-End Machine Learning Web Application
+
+<p align="center">
+  <strong>An AI-powered application that predicts the likelihood of heart disease based on patient health parameters.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-Random%20Forest-orange?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Render-Deployed-46E3B7?style=flat-square&logo=render&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS%20ECR-Image%20Pushed-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+</p>
+
+---
 
 An end-to-end Machine Learning application that predicts the likelihood of heart disease based on patient health parameters.
 
@@ -51,7 +74,7 @@ https://heart-disease-prediction-project-1k3c.onrender.com/docs
 
 ---
 
-## 1. Project Overview
+## 1. 📖 Project Overview
 
 Heart disease is a major health concern worldwide. Machine Learning can help identify patterns in patient health data and estimate the likelihood of heart disease.
 
@@ -67,7 +90,7 @@ The application follows a complete end-to-end Machine Learning workflow:
 
 ---
 
-## 2. Project Objectives
+## 2. 🎯 Project Objectives
 
 - Develop a Machine Learning classification model for heart disease prediction.
 - Perform data cleaning and preprocessing.
@@ -86,9 +109,10 @@ The application follows a complete end-to-end Machine Learning workflow:
 
 ---
 
-## 3. Key Features
+## 3. ✨ Key Features
 
-### Machine Learning
+### 🧠 Machine Learning
+
 - Data preprocessing and cleaning.
 - Exploratory Data Analysis.
 - Feature engineering.
@@ -97,7 +121,8 @@ The application follows a complete end-to-end Machine Learning workflow:
 - Prediction probability calculation.
 - Saved model artifact for reuse.
 
-### Backend
+### ⚙️ Backend
+
 - FastAPI-based REST API.
 - Pydantic input validation.
 - Model loading using Joblib.
@@ -106,7 +131,8 @@ The application follows a complete end-to-end Machine Learning workflow:
 - CORS configuration for frontend connectivity.
 - Error handling.
 
-### Frontend
+### 🎨 Frontend
+
 - Interactive React interface.
 - Health parameter input form.
 - API integration using Fetch.
@@ -114,7 +140,8 @@ The application follows a complete end-to-end Machine Learning workflow:
 - Prediction probability display.
 - Error handling for API communication.
 
-### Deployment and Development
+### 🚀 Deployment and Development
+
 - GitHub version control.
 - GitHub Actions CI workflow.
 - Render backend hosting.
@@ -127,7 +154,53 @@ The application follows a complete end-to-end Machine Learning workflow:
 
 ---
 
-## 4. Technologies Used
+## 4. 🛠️ Technologies Used
+
+### Technology Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,react,vite,fastapi,docker,git,github,githubactions,aws,vscode" />
+</p>
+
+### Data Science and Machine Learning
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Joblib-2C3E50?style=for-the-badge"/>
+</p>
+
+### Backend Development
+
+<p align="left">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Uvicorn-4051B5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+</p>
+
+### Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,vite" />
+</p>
+
+### DevOps and Cloud
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,github,githubactions,aws" />
+</p>
+
+### Deployment Platforms
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Amazon%20ECR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
+</p>
 
 | Category | Technologies |
 |---|---|
@@ -152,7 +225,7 @@ The application follows a complete end-to-end Machine Learning workflow:
 
 ---
 
-## 5. Dataset Description
+## 5. 📊 Dataset Description
 
 The project uses a heart disease dataset containing patient health information and a target variable indicating the presence or absence of heart disease.
 
@@ -182,7 +255,7 @@ The target column is used during model training and is not required as an input 
 
 ---
 
-## 6. Machine Learning Workflow
+## 6. 🔄 Machine Learning Workflow
 
 ### Step 1: Data Collection
 
@@ -281,7 +354,7 @@ This allows the backend to load the trained model without retraining it every ti
 
 ---
 
-## 7. Model Development
+## 7. 🤖 Model Development
 
 The project uses the **Random Forest Classifier**.
 
@@ -310,7 +383,7 @@ Random Forest is an ensemble learning algorithm that builds multiple decision tr
 
 ---
 
-## 8. Model Deployment Architecture
+## 8. 🏗️ Model Deployment Architecture
 
 The application uses a separate frontend and backend deployment architecture.
 
@@ -384,7 +457,7 @@ The application uses a separate frontend and backend deployment architecture.
 
 ---
 
-## 9. Project Structure
+## 9. 📁 Project Structure
 
 ```text
 Heart-Disease-prediction-Project/
@@ -431,7 +504,7 @@ Heart-Disease-prediction-Project/
 
 ---
 
-## 10. Installation and Setup
+## 10. 🚀 Installation and Setup
 
 Follow these steps to run the project locally.
 
@@ -490,7 +563,7 @@ pip install -r requirements.txt
 
 ---
 
-## 11. Running the Backend
+## 11. ⚙️ Running the Backend
 
 Make sure you are inside the `backend` directory and the virtual environment is activated.
 
@@ -523,7 +596,7 @@ The API documentation allows you to test endpoints directly through Swagger UI.
 
 ---
 
-## 12. Running the Frontend
+## 12. 🎨 Running the Frontend
 
 Open a new terminal.
 
@@ -563,7 +636,7 @@ Open the URL in your browser.
 
 ---
 
-## 13. API Documentation
+## 13. 🔌 API Documentation
 
 The project uses FastAPI to expose the trained Machine Learning model through a REST API.
 
@@ -601,7 +674,7 @@ The endpoint accepts patient information in JSON format and returns a prediction
 
 ---
 
-## 14. Sample Prediction Request
+## 14. 🧪 Sample Prediction Request
 
 ### Input JSON
 
@@ -643,7 +716,7 @@ The endpoint accepts patient information in JSON format and returns a prediction
 
 ---
 
-## 15. Automated Testing and CI
+## 15. 🔄 Automated Testing and CI
 
 GitHub Actions is used to automate backend testing.
 
@@ -685,13 +758,13 @@ GitHub Actions automatically runs the configured tests when changes are pushed t
 
 ---
 
-## 16. Cloud Deployment – Render and Vercel
+## 16. ☁️ Cloud Deployment – Render and Vercel
 
 The application is currently deployed using two separate hosting platforms.
 
 ### Frontend Deployment – Vercel
 
-**Status: Completed**
+<kbd>STATUS: COMPLETED</kbd>
 
 The React frontend is deployed using Vercel.
 
@@ -727,7 +800,7 @@ Vercel hosts the frontend and serves the application through a public URL.
 
 ### Backend Deployment – Render
 
-**Status: Completed**
+<kbd>STATUS: COMPLETED</kbd>
 
 The FastAPI backend is deployed using Render.
 
@@ -747,301 +820,4 @@ Configuration:
 | Root Directory | `backend` |
 | Runtime | Python |
 | Build Command | `pip install -r requirements.txt` |
-| Start Command | `python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT` |
-| Health Check Path | `/` |
-
-Implemented:
-
-- Connected the GitHub repository to Render.
-- Configured the backend root directory.
-- Installed Python dependencies.
-- Configured the Uvicorn start command.
-- Configured CORS for the Vercel frontend.
-- Enabled automatic deployments from GitHub.
-- Successfully tested the prediction API.
-
-Render hosts the backend API and processes prediction requests from the frontend.
-
-### CORS Configuration
-
-Cross-Origin Resource Sharing (CORS) allows the deployed frontend to communicate with the backend.
-
-The backend permits requests from:
-
-```python
-allow_origins=[
-    "http://localhost:5173",
-    "https://heart-disease-prediction-project-kappa.vercel.app"
-]
-```
-
-### Current Deployment Workflow
-
-```text
-             GITHUB REPOSITORY
-                     |
-              GITHUB ACTIONS
-                (CI Tests)
-                     |
-             +-------+-------+
-             |               |
-           VERCEL          RENDER
-         (Frontend)       (Backend)
-             |               |
-             +------ API ----+
-                     |
-               LIVE APPLICATION
-```
-
-When code changes are pushed to the connected GitHub repository, Render and Vercel can automatically deploy the latest changes.
-
-**Note:** GitHub Actions currently runs automated backend tests. Render and Vercel handle their own automatic deployments. The CI workflow is not currently configured as a deployment approval gate.
-
----
-
-## 17. Docker and AWS Implementation
-
-Docker and AWS are used as part of the project's containerization and cloud infrastructure workflow.
-
-### 17.1 Docker Implementation
-
-**Status: Completed**
-
-Docker was used to package the backend application and its dependencies into a container image.
-
-Completed activities:
-
-- Created a Docker image for the backend application.
-- Tagged the Docker image for AWS Elastic Container Registry.
-- Prepared the container image for cloud deployment.
-
-Docker helps maintain a consistent application environment and simplifies deployment across different systems.
-
-### 17.2 AWS Account and CLI Configuration
-
-**Status: Completed**
-
-AWS was configured using the AWS Command Line Interface (AWS CLI).
-
-Completed activities:
-
-- AWS account registration.
-- AWS CLI configuration.
-- AWS credentials configuration.
-- AWS region configuration.
-
-**AWS Region:**
-
-```text
-Asia Pacific (Sydney)
-ap-southeast-2
-```
-
-### 17.3 Amazon Elastic Container Registry (ECR)
-
-**Status: Completed**
-
-Amazon Elastic Container Registry (ECR) is a managed service used to store Docker container images.
-
-An ECR repository was created for the Heart Disease Prediction backend.
-
-**Repository Name:**
-
-```text
-heart-disease-api
-```
-
-**AWS Region:**
-
-```text
-ap-southeast-2
-```
-
-Completed activities:
-
-- Created the ECR repository.
-- Tagged the Docker image.
-- Authenticated Docker with AWS ECR.
-- Successfully pushed the Docker image to the ECR repository.
-
-This makes the Docker image available in AWS ECR for future deployment.
-
-### 17.4 Amazon EC2 Deployment
-
-**Status: Pending verification and implementation**
-
-Amazon EC2 provides virtual servers in the cloud.
-
-The next stage is to deploy the Docker image stored in ECR on an EC2 instance.
-
-Planned activities:
-
-1. Verify whether an EC2 instance already exists in the Sydney region.
-2. Create an eligible EC2 instance if required.
-3. Configure the instance and security group.
-4. Install Docker on EC2.
-5. Configure EC2 authentication with Amazon ECR.
-6. Pull the Docker image from ECR.
-7. Run the backend Docker container.
-8. Configure the application port.
-9. Test the backend using the EC2 public endpoint.
-
-**Important:** The Docker image has been pushed to AWS ECR, but the EC2 container deployment has not yet been confirmed. Therefore, the application is currently hosted on Render, not EC2.
-
-### 17.5 Docker and AWS Implementation Status
-
-| Component | Status |
-|---|---|
-| AWS account registration | Completed |
-| AWS CLI configuration | Completed |
-| Sydney region configuration | Completed |
-| Docker image creation | Completed |
-| Docker image tagging | Completed |
-| ECR repository creation | Completed |
-| Docker image pushed to ECR | Completed |
-| EC2 instance creation | Pending verification |
-| Docker installation on EC2 | Pending |
-| Pulling image from ECR to EC2 | Pending |
-| Running Docker container on EC2 | Pending |
-| Testing EC2 deployment | Pending |
-
-### 17.6 Docker and AWS Architecture
-
-```text
-        BACKEND APPLICATION
-                 |
-                 v
-               DOCKER
-                 |
-                 v
-           DOCKER IMAGE
-                 |
-                 v
-              AWS ECR
-          (Image Storage)
-                 |
-                 v
-              AWS EC2
-        (Deployment Pending)
-                 |
-                 v
-         DOCKER CONTAINER
-        (Deployment Pending)
-                 |
-                 v
-          FASTAPI BACKEND
-```
-
-### AWS Cost Considerations
-
-The use of Docker itself does not require a Docker license fee for this workflow. However, AWS resources can incur charges.
-
-EC2, ECR storage, data transfer, public IPv4 addresses, and other resources are subject to their respective pricing and free-tier eligibility.
-
-AWS deployment should be performed after checking account eligibility, available credits, and the current billing dashboard.
-
----
-
-## 18. Environment Variables
-
-The frontend uses the following environment variable:
-
-| Variable | Description |
-|---|---|
-| `VITE_API_URL` | Base URL of the FastAPI backend |
-
-For local development:
-
-```env
-VITE_API_URL=http://127.0.0.1:8000
-```
-
-For production:
-
-```env
-VITE_API_URL=https://heart-disease-prediction-project-1k3c.onrender.com
-```
-
-The frontend uses this variable to construct the prediction endpoint:
-
-```javascript
-const API_URL = `${import.meta.env.VITE_API_URL}/predict`;
-```
-
-**Important:** Vite environment variables prefixed with `VITE_` are exposed to frontend code. Do not store passwords, private keys, or secrets in them.
-
----
-
-## 19. Challenges and Solutions
-
-Some important challenges addressed during development:
-
-| Challenge | Solution |
-|---|---|
-| Handling missing or zero-valued health inputs | Used stored training means for specified zero values |
-| Categorical feature conversion | Applied One-Hot Encoding |
-| Feature mismatch during prediction | Aligned input columns with saved training feature columns |
-| Saving the trained model | Used Joblib serialization |
-| Connecting frontend and backend | Integrated FastAPI using Fetch |
-| Cross-origin request errors | Configured FastAPI CORS middleware |
-| Backend deployment | Deployed FastAPI on Render |
-| Frontend deployment | Deployed React application on Vercel |
-| Automated testing | Configured GitHub Actions with Pytest |
-| Containerizing backend | Used Docker to create a backend image |
-| Cloud image storage | Created AWS ECR repository and pushed the Docker image |
-
----
-
-## 20. Future Improvements
-
-Potential improvements include:
-
-- Complete AWS EC2 deployment.
-- Run the Docker container on EC2.
-- Configure a production-ready HTTPS endpoint for the EC2 deployment.
-- Add more comprehensive automated tests.
-- Improve model evaluation and compare additional classification algorithms.
-- Add model explainability using SHAP or LIME.
-- Improve input validation and user experience.
-- Add interactive visualizations.
-- Add model monitoring and performance tracking.
-- Introduce user authentication if required.
-- Improve accessibility and responsive design.
-- Implement automated Docker image deployment through GitHub Actions.
-
----
-
-## 21. Disclaimer
-
-This project is developed for **educational and demonstration purposes only**.
-
-The predictions generated by the Machine Learning model are not medical diagnoses and should not be used as a substitute for professional medical advice, diagnosis, or treatment.
-
-The model's output represents a prediction based on patterns learned from its training dataset. Its performance on real-world patients has not been established through clinical validation.
-
-Always consult a qualified healthcare professional for medical concerns.
-
----
-
-## 22. Author
-
-**Sakshi Parab**
-
-M.Sc. Computer Science | Machine Learning | AI Development
-
-### Project Links
-
-- **GitHub:** https://github.com/sakshiii132/Heart-Disease-prediction-Project
-- **Live Application:** https://heart-disease-prediction-project-kappa.vercel.app/
-- **Backend API:** https://heart-disease-prediction-project-1k3c.onrender.com/
-- **API Documentation:** https://heart-disease-prediction-project-1k3c.onrender.com/docs
-
----
-
-<p align="center">
-
-**Built with Python, Machine Learning, FastAPI, React, Docker and AWS.**
-
-⭐ If you find this project useful, consider giving the repository a star!
-
-</p>
+| Start Command | `python -m uvicorn app.main:app --host 0.0.0.0
