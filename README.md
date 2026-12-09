@@ -68,10 +68,6 @@ https://heart-disease-prediction-project-1k3c.onrender.com/docs
 17. Docker and AWS Implementation
 18. Environment Variables
 19. Challenges and Solutions
-20. Future Improvements
-21. Disclaimer
-22. Author
-
 ---
 
 ## 1. 📖 Project Overview
